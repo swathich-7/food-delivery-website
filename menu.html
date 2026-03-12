@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodExpress - Menu</title>
+    <link rel="stylesheet" href="fdstyle.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="home.html" class="logo">
+                <div class="logo-icon">🍔</div>
+                <span class="logo-text">FoodExpress</span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="home.html" class="nav-link">Home</a>
+                <a href="menu.html" class="nav-link active">Menu</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Menu Page -->
+    <div class="menu-page">
+        <div class="container">
+            <!-- Header -->
+            <div class="section-header">
+                <h1 class="section-title">Our Menu</h1>
+                <p class="section-subtitle">Discover delicious dishes from top restaurants</p>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="search-container">
+                <div class="search-box">
+                    <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.3-4.3"></path>
+                    </svg>
+                    <input type="text" id="searchInput" placeholder="Search for dishes..." class="search-input">
+                </div>
+            </div>
+
+            <!-- Category Filters -->
+            <div class="category-filters">
+                <button class="category-btn active" data-category="all">All</button>
+                <button class="category-btn" data-category="burgers">Burgers</button>
+                <button class="category-btn" data-category="italian">Italian</button>
+                <button class="category-btn" data-category="asian">Asian</button>
+                <button class="category-btn" data-category="mexican">Mexican</button>
+                <button class="category-btn" data-category="healthy">Healthy</button>
+                <button class="category-btn" data-category="desserts">Desserts</button>
+            </div>
+
+            <!-- Food Grid -->
+            <div class="food-grid" id="foodGrid">
+                <!-- Gourmet Burger -->
+                <div class="food-card" data-category="burgers">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1761315413892-e657595928ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxnb3VybWV0JTIwYnVyZ2VyJTIwbWVhbHxlbnwxfHx8fDE3NzMzMDEwMzl8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="Gourmet Burger">
+                        <div class="food-badge">Burgers</div>
+                    </div>
+                    <div class="food-content">
+                        <h3 class="food-name">Gourmet Burger</h3>
+                        <p class="food-description">Juicy beef patty with fresh lettuce, tomato, cheese, and our special sauce</p>
+                        <div class="food-meta">
+                            <div class="food-rating">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="2">
+                                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                                </svg>
+                                <span class="rating-value">4.8</span>
+                                <span class="rating-count">(120+)</span>
+                            </div>
+                            <div class="food-time">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                <span>20-25 min</span>
+                            </div>
+                        </div>
+                        <div class="food-footer">
+                            <div class="food-price">$12.99</div>
+                            <button class="btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Creamy Pasta -->
+                <div class="food-card" data-category="italian">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1609166639722-47053ca112ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwYXN0YSUyMGl0YWxpYW4lMjBmb29kfGVufDF8fHx8MTc3MzI5ODIxMnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="Creamy Pasta">
+                        <div class="food-badge">Italian</div>
+                    </div>
+                    <div class="food-content">
+                        <h3 class="food-name">Creamy Pasta</h3>
+                        <p class="food-description">Authentic Italian pasta with rich creamy sauce and fresh herbs</p>
+                        <div class="food-meta">
+                            <div class="food-rating">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="2">
+                                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                                </svg>
+                                <span class="rating-value">4.9</span>
+                                <span class="rating-count">(120+)</span>
+                            </div>
+                            <div class="food-time">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                <span>25-30 min</span>
+                            </div>
+                        </div>
+                        <div class="food-footer">
+                            <div class="food-price">$14.99</div>
+                            <button class="btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fresh Pizza -->
+                <div class="food-card" data-category="italian">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1707896543317-da87bde75ff6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwaXp6YSUyMHNsaWNlJTIwZnJlc2h8ZW58MXx8fHwxNzczMjY1Njc5fDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="Fresh Pizza">
+                        <div class="food-badge">Italian</div>
+                    </div>
+                    <div class="food-content">
+                        <h3 class="food-name">Fresh Pizza</h3>
+                        <p class="food-description">Wood-fired pizza with premium toppings and melted mozzarella</p>
+                        <div class="food-meta">
+                            <div class="food-rating">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="2">
+                                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                                </svg>
+                                <span class="rating-value">4.7</span>
+                                <span class="rating-count">(120+)</span>
+                            </div>
+                            <div class="food-time">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                <span>30-35 min</span>
+                            </div>
+                        </div>
+                        <div class="food-footer">
+                            <div class="food-price">$16.99</div>
+                            <button class="btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sushi Platter -->
+                <div class="food-card" data-category="asian">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1770164520620-a5612325635b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzdXNoaSUyMHBsYXR0ZXIlMjBhc2lhbnxlbnwxfHx8fDE3NzMyNDcxNDh8MA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="Sushi Platter">
+                        <div class="food-badge">Asian</div>
+                    </div>
+                    <div class="food-content">
+                        <h3 class="food-name">Sushi Platter</h3>
+                        <p class="food-description">Assorted fresh sushi with wasabi, ginger, and soy sauce</p>
+                        <div class="food-meta">
+                            <div class="food-rating">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="2">
+                                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                                </svg>
+                                <span class="rating-value">4.9</span>
+                                <span class="rating-count">(120+)</span>
+                            </div>
+                            <div class="food-time">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                <span>15-20 min</span>
+                            </div>
+                        </div>
+                        <div class="food-footer">
+                            <div class="food-price">$18.99</div>
+                            <button class="btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Healthy Bowl -->
+                <div class="food-card" data-category="healthy">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1615865417491-9941019fbc00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzYWxhZCUyMGhlYWx0aHklMjBib3dsfGVufDF8fHx8MTc3MzIwODY3OHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="Healthy Bowl">
+                        <div class="food-badge">Healthy</div>
+                    </div>
+                    <div class="food-content">
+                        <h3 class="food-name">Healthy Bowl</h3>
+                        <p class="food-description">Fresh mixed greens with grilled chicken, avocado, and vinaigrette</p>
+                        <div class="food-meta">
+                            <div class="food-rating">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="2">
+                                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                                </svg>
+                                <span class="rating-value">4.6</span>
+                                <span class="rating-count">(120+)</span>
+                            </div>
+                            <div class="food-time">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                <span>15-20 min</span>
+                            </div>
+                        </div>
+                        <div class="food-footer">
+                            <div class="food-price">$11.99</div>
+                            <button class="btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tacos Trio -->
+                <div class="food-card" data-category="mexican">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1707603571504-86c1ea50903e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx0YWNvcyUyMG1leGljYW4lMjBmb29kfGVufDF8fHx8MTc3MzI2NzgyN3ww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="Tacos Trio">
+                        <div class="food-badge">Mexican</div>
+                    </div>
+                    <div class="food-content">
+                        <h3 class="food-name">Tacos Trio</h3>
+                        <p class="food-description">Three authentic Mexican tacos with your choice of fillings</p>
+                        <div class="food-meta">
+                            <div class="food-rating">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="2">
+                                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                                </svg>
+                                <span class="rating-value">4.8</span>
+                                <span class="rating-count">(120+)</span>
+                            </div>
+                            <div class="food-time">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                <span>20-25 min</span>
+                            </div>
+                        </div>
+                        <div class="food-footer">
+                            <div class="food-price">$13.99</div>
+                            <button class="btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chocolate Cake -->
+                <div class="food-card" data-category="desserts">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1759426016293-1b8be5849a72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkZXNzZXJ0JTIwY2FrZSUyMHN3ZWV0fGVufDF8fHx8MTc3MzI1MjI4Nnww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="Chocolate Cake">
+                        <div class="food-badge">Desserts</div>
+                    </div>
+                    <div class="food-content">
+                        <h3 class="food-name">Chocolate Cake</h3>
+                        <p class="food-description">Decadent chocolate cake with rich frosting and fresh berries</p>
+                        <div class="food-meta">
+                            <div class="food-rating">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="2">
+                                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                                </svg>
+                                <span class="rating-value">4.9</span>
+                                <span class="rating-count">(120+)</span>
+                            </div>
+                            <div class="food-time">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                <span>10-15 min</span>
+                            </div>
+                        </div>
+                        <div class="food-footer">
+                            <div class="food-price">$7.99</div>
+                            <button class="btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ramen Bowl -->
+                <div class="food-card" data-category="asian">
+                    <div class="food-image">
+                        <img src="https://images.unsplash.com/photo-1653697469316-955d5ebe5994?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxyYW1lbiUyMG5vb2RsZXMlMjBib3dsfGVufDF8fHx8MTc3MzIzODkyNHww&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral" alt="Ramen Bowl">
+                        <div class="food-badge">Asian</div>
+                    </div>
+                    <div class="food-content">
+                        <h3 class="food-name">Ramen Bowl</h3>
+                        <p class="food-description">Authentic Japanese ramen with tender pork, egg, and vegetables</p>
+                        <div class="food-meta">
+                            <div class="food-rating">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="2">
+                                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                                </svg>
+                                <span class="rating-value">4.8</span>
+                                <span class="rating-count">(120+)</span>
+                            </div>
+                            <div class="food-time">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <polyline points="12 6 12 12 16 14"></polyline>
+                                </svg>
+                                <span>25-30 min</span>
+                            </div>
+                        </div>
+                        <div class="food-footer">
+                            <div class="food-price">$15.99</div>
+                            <button class="btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <div class="logo-icon">🍔</div>
+                        <span class="logo-text">FoodExpress</span>
+                    </div>
+                    <p class="footer-text">
+                        Delicious food delivered to your doorstep in minutes. Fresh, fast, and always satisfying.
+                    </p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 class="footer-heading">Contact Us</h3>
+                    <ul class="footer-contact">
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            <span>+1 (555) 123-4567</span>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                            </svg>
+                            <span>hello@foodexpress.com</span>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <span>123 Food Street, NY 10001</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 FoodExpress. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="menu.js"></script>
+</body>
+</html>
